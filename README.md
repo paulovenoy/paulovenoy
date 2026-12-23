@@ -20,6 +20,7 @@ No [Niterói em Cores](https://paulovenoy.github.io/niteroi-em-cores/), reuni ci
 
 | Projeto | Experimente |
 | :--- | :--- |
+| [venoyScripts](https://github.com/paulovenoy/venoyScripts) | Teste 30 scripts para HTML e WordPress, do título animado ao rodízio de banners. |
 | [venoyJobs](https://github.com/paulovenoy/venoyJobs) | Edite um currículo acompanhando a prévia A4 e salve em PDF. |
 | [venoyShortcuts](https://github.com/paulovenoy/venoyShortcuts) | Transforme vídeos em GIFs ou monte um PDF pelo iPhone. |
 | [venoyBot](https://github.com/paulovenoy/venoyBot) | Responda a um vídeo com `/som` no WhatsApp para criar uma figurinha. |
