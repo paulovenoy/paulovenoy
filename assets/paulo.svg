@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Segoe UI,Arial,sans-serif" fill="white">
+<defs>
+<radialGradient id="sky" cx="86%" cy="68%" r="80%">
+<stop stop-color="#116aff"/><stop offset=".4" stop-color="#1039bd"/><stop offset="1" stop-color="#071335"/>
+</radialGradient>
+<linearGradient id="line" x2="1" y2="0">
+<stop stop-color="#1045fc" stop-opacity="0"/><stop offset=".55" stop-color="#78dcff"/><stop offset="1" stop-color="#83afff" stop-opacity=".28"/>
+</linearGradient>
+<clipPath id="edge"><rect width="1200" height="320" rx="25"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="1200" height="320" fill="url(#sky)"/>
+<path d="M485 350 C815 305 762 -170 1260 48" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M491 350 C817 295 769 -154 1260 53" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M497 350 C819 285 776 -138 1260 58" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M503 350 C821 275 783 -122 1260 63" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M509 350 C823 265 790 -106 1260 68" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M515 350 C825 255 797 -90 1260 73" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M521 350 C827 245 804 -74 1260 78" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M527 350 C829 235 811 -58 1260 83" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M533 350 C831 225 818 -42 1260 88" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M539 350 C833 215 825 -26 1260 93" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M545 350 C835 205 832 -10 1260 98" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M551 350 C837 195 839 6 1260 103" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M557 350 C839 185 846 22 1260 108" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M563 350 C841 175 853 38 1260 113" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M569 350 C843 165 860 54 1260 118" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M575 350 C845 155 867 70 1260 123" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M581 350 C847 145 874 86 1260 128" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M587 350 C849 135 881 102 1260 133" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M593 350 C851 125 888 118 1260 138" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M599 350 C853 115 895 134 1260 143" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M605 350 C855 105 902 150 1260 148" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M611 350 C857 95 909 166 1260 153" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M617 350 C859 85 916 182 1260 158" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M623 350 C861 75 923 198 1260 163" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M629 350 C863 65 930 214 1260 168" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M635 350 C865 55 937 230 1260 173" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M641 350 C867 45 944 246 1260 178" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M647 350 C869 35 951 262 1260 183" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M653 350 C871 25 958 278 1260 188" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M659 350 C873 15 965 294 1260 193" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M665 350 C875 5 972 310 1260 198" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M671 350 C877 -5 979 326 1260 203" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M677 350 C879 -15 986 342 1260 208" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M683 350 C881 -25 993 358 1260 213" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M689 350 C883 -35 1000 374 1260 218" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M695 350 C885 -45 1007 390 1260 223" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M701 350 C887 -55 1014 406 1260 228" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M707 350 C889 -65 1021 422 1260 233" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M713 350 C891 -75 1028 438 1260 238" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M719 350 C893 -85 1035 454 1260 243" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M725 350 C895 -95 1042 470 1260 248" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M731 350 C897 -105 1049 486 1260 253" stroke="url(#line)" stroke-width="1.6" fill="none"/>
+<path d="M63 66 C42 92 96 91 99 64 L111 83 L132 47" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M63 66 Q80 44 99 64" stroke="white" stroke-width="9" fill="none" stroke-linecap="round"/>
+<text x="154" y="77" font-weight="600" font-size="25" letter-spacing="4">VENOY STUDIO</text>
+<text x="51" y="200" font-size="105" font-weight="700" letter-spacing="-5">Paulo Venoy</text>
+<text x="59" y="265" font-size="34" fill="#c0d6ff">Desenvolvedor full-stack</text>
+</g>
+</svg>

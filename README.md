@@ -1,32 +1,22 @@
-<div align="center">
+<img src="assets/paulo.svg" width="100%" alt="Paulo Venoy · Desenvolvedor full-stack · Venoy Studio">
 
-<img src="assets/logo-blue.png" width="94" alt="Venoy Studio">
+<p align="center">
+  <a href="https://venoystudio.online/"><b>Venoy Studio</b></a> &nbsp; · &nbsp;
+  <a href="https://instagram.com/paulovenoy">Instagram</a> &nbsp; · &nbsp;
+  <a href="mailto:eupaulovenoy@gmail.com">E-mail</a>
+</p>
 
-# Paulo Venoy
+Sou de **Niterói, RJ**, e fundei o [Venoy Studio](https://github.com/Venoy-Studio). Gosto de transformar tarefas que se repetem em ferramentas pequenas, como um atalho para montar PDFs no iPhone ou um script para alternar banners no WordPress.
 
-Desenvolvedor full-stack · Fundador do [Venoy Studio](https://github.com/Venoy-Studio) · Niterói, RJ
+### Projetos em destaque
 
-[Contato](mailto:eupaulovenoy@gmail.com) · [Estúdio](https://venoystudio.online/) · [Instagram](https://instagram.com/paulovenoy)
+<p align="center">
+  <a href="https://github.com/paulovenoy/venoyScripts"><img src="assets/venoyScripts.svg" width="49%" alt="venoyScripts · 30 scripts para a web"></a>
+  <a href="https://github.com/paulovenoy/venoyJobs"><img src="assets/venoyJobs.svg" width="49%" alt="venoyJobs · Editor de currículos"></a><br>
+  <a href="https://github.com/paulovenoy/venoyShortcuts"><img src="assets/venoyShortcuts.svg" width="49%" alt="venoyShortcuts · Atalhos para iPhone"></a>
+  <a href="https://github.com/paulovenoy/niteroi-em-cores"><img src="assets/niteroi-em-cores.svg" width="49%" alt="Niterói em Cores · Paletas da cidade"></a>
+</p>
 
-</div>
+Também desenvolvo bots para [WhatsApp](https://github.com/paulovenoy/venoyBot) e [Discord](https://github.com/paulovenoy/venoyRoxy). Guardo meus guias de terminal, Git e Linux no [venoyBox](https://github.com/paulovenoy/venoyBox).
 
-## Daqui de Niterói
-
-No [Niterói em Cores](https://paulovenoy.github.io/niteroi-em-cores/), reuni cinco lugares da cidade em um atlas de paletas. Dá para sair de uma foto do MAC com as cores prontas para usar no CSS.
-
-[![Niterói em Cores, da fotografia à paleta](https://raw.githubusercontent.com/paulovenoy/niteroi-em-cores/main/preview/desktop.png)](https://paulovenoy.github.io/niteroi-em-cores/)
-
-## O que tenho construído
-
-| Projeto | Experimente |
-| :--- | :--- |
-| [venoyScripts](https://github.com/paulovenoy/venoyScripts) | Teste 30 scripts para HTML e WordPress, do título animado ao rodízio de banners. |
-| [venoyJobs](https://github.com/paulovenoy/venoyJobs) | Edite um currículo acompanhando a prévia A4 e salve em PDF. |
-| [venoyShortcuts](https://github.com/paulovenoy/venoyShortcuts) | Transforme vídeos em GIFs ou monte um PDF pelo iPhone. |
-| [venoyBot](https://github.com/paulovenoy/venoyBot) | Responda a um vídeo com `/som` no WhatsApp para criar uma figurinha. |
-| [venoyRoxy](https://github.com/paulovenoy/venoyRoxy) | Configure as boas-vindas de cada servidor do Discord pelo painel. |
-| [Venoy Finance](https://github.com/paulovenoy/venoyFinances2.0) | Registre despesas e acompanhe o orçamento do mês. |
-
-Também mantenho o [venoyBox](https://github.com/paulovenoy/venoyBox), meu caderno de comandos e guias de Windows, Linux e desenvolvimento.
-
-**No dia a dia** · TypeScript, React, Next.js, Node.js, Python e Cloudflare Workers.
+**No dia a dia** &nbsp; TypeScript · React · Next.js · Node.js · Python · Cloudflare Workers
