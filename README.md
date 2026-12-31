@@ -22,7 +22,7 @@ Gosto tanto de construir aplicações completas quanto de resolver pequenos prob
 
 ### Onde o Céu Caiu
 
-<a href="https://github.com/paulovenoy/onde-o-ceu-caiu"><img src="https://raw.githubusercontent.com/paulovenoy/onde-o-ceu-caiu/main/docs/imagens/readme/capa.png" width="100%" alt="Onde o Céu Caiu — RPG de ação em pixel art"></a>
+<a href="https://github.com/paulovenoy/onde-o-ceu-caiu"><img src="https://raw.githubusercontent.com/paulovenoy/onde-o-ceu-caiu/main/public/assets/title/sky.png" width="100%" alt="Céu estrelado de Orla — Onde o Céu Caiu"></a>
 
 **Um RPG de ação em pixel art com 18 capítulos, 11 raças, 14 classes e dois finais.** Edição Venoy de Crônicas de Aether, com uma jornada pelo mundo de Orla.
 
