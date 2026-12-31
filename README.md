@@ -1,9 +1,9 @@
-<img src="assets/paulo.svg" width="100%" alt="Paulo Venoy · Desenvolvedor full-stack · Venoy Studio">
+<img src="assets/baia.svg" width="100%" alt="Paulo Venoy, desenvolvedor full-stack e fundador do Venoy Studio. Pixel art do MAC e de uma barca na Baía de Guanabara.">
 
 <p align="center">
-  <a href="https://venoystudio.online/"><b>Venoy Studio</b></a> &nbsp; · &nbsp;
-  <a href="https://instagram.com/paulovenoy">Instagram</a> &nbsp; · &nbsp;
-  <a href="mailto:eupaulovenoy@gmail.com">E-mail</a>
+  <a href="https://venoystudio.online/"><img src="assets/link-studio.svg" width="32%" alt="Venoy Studio"></a>
+  <a href="https://instagram.com/paulovenoy"><img src="assets/link-instagram.svg" width="32%" alt="Instagram"></a>
+  <a href="mailto:eupaulovenoy@gmail.com"><img src="assets/link-email.svg" width="32%" alt="E-mail"></a>
 </p>
 
 Sou de **Niterói, RJ**, e fundei o [Venoy Studio](https://github.com/Venoy-Studio). Gosto de transformar tarefas que se repetem em ferramentas pequenas, como um atalho para montar PDFs no iPhone ou um script para alternar banners no WordPress.
